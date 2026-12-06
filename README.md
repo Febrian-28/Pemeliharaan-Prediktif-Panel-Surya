@@ -83,7 +83,7 @@ Workspace/
 │   ├── app.js                        # Logika prediksi & TOPSIS di sisi browser
 │   ├── catatan                       # Referensi struktur JSON model (kelas & trees)
 │   └── README.md                     # Dokumentasi proyek
-└── sistem/
+└── sistem perhitungan/
     ├── eksplorasi_data.ipynb         # Analisis data eksploratif (EDA)
     ├── preprocess.py                 # Skrip prapemrosesan data
     ├── model_xgboost.ipynb           # Pelatihan & evaluasi model XGBoost
@@ -123,7 +123,7 @@ Proyek ini menggunakan perangkat lunak dan *library* berikut:
 
 ### A. Menjalankan Pemodelan & Validasi Sistem (Python)
 
-1. Masuk ke folder `sistem/` melalui terminal.
+1. Masuk ke folder `sistem perhitungan/` melalui terminal.
 2. Pastikan *library* Python yang dibutuhkan sudah terpasang:
 
 ```bash
@@ -144,7 +144,7 @@ jupyter notebook
 
 ### B. Memeriksa Perhitungan Manual (Excel)
 
-Buka file `sistem/EXCEL_PROJEK.xlsx` menggunakan Microsoft Excel atau LibreOffice Calc untuk melihat rincian rumus, matriks normalisasi, pembobotan, hingga peringkat akhir secara manual.
+Buka file `sistem perhitungan /EXCEL_PROJEK.xlsx` menggunakan Microsoft Excel atau LibreOffice Calc untuk melihat rincian rumus, matriks normalisasi, pembobotan, hingga peringkat akhir secara manual.
 
 ### C. Menjalankan Aplikasi Web SPK
 
